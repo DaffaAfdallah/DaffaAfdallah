@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=daffaafdallah&label=Profile%20views&color=0e75b6&style=flat" alt="daffaafdallah" /> </p>
 
-- 🌱 I’m currently learning **React**
+- 🌱 I’m currently learning **Everything**
 
 - 📫 How to reach me **daffaafdallah11@gmail.com**
 
